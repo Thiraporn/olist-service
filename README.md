@@ -109,7 +109,7 @@ This project focuses on:
 - Added basic Seller and Product Analytics Dashboard
 
 ## `1.0.2` → Improvements
-**Branch:** `main`  
+**Branch:** `DEV`  
 **Release Date:** 26/12/2026 – 6:00 PM
 
 - Updated Sales Performance Dashboard to display the Top 5 highest-ranked items.
