@@ -91,17 +91,29 @@ This project focuses on:
   </a>
 
 ---
-## 🚀 Version
+## 🚀 Version 
 
-* `0.0.1-SNAPSHOT` → first release (Spring boot and plug in authentication-service) 
-* `1.0.0` → v1.0-enable-kotlin (7/7/2026 7.00 p.m.)
-  - upgrade-kotlin 
-  - simple dashboard revenue analytics
-  - simple dashboard customer analytics
-  - simple dashboard delivery analytics
-  - simple dashboard sale analytics
-  - simple dashboard seller and product analytics
+## `1.0.1-SNAPSHOT` → Initial Release
+- Initial Spring Boot project setup
+- Integrated authentication-service plugin
 
+## `1.0.0` → Features
+**Branch:** `v1.0-enable-kotlin`  
+**Release Date:** 07/07/2026 – 7:00 PM
+
+- Upgraded project to Kotlin
+- Added basic Revenue Analytics Dashboard
+- Added basic Customer Analytics Dashboard
+- Added basic Delivery Analytics Dashboard
+- Added basic Sales Analytics Dashboard
+- Added basic Seller and Product Analytics Dashboard
+
+## `1.0.2` → Improvements
+**Branch:** `main`  
+**Release Date:** 26/12/2026 – 6:00 PM
+
+- Updated Sales Performance Dashboard to display the Top 5 highest-ranked items.
+- Configured Cross-Origin Resource Sharing (CORS).
 
 --- 
 
