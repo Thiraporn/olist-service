@@ -98,7 +98,7 @@ interface RevenueAnalyticsRepository : JpaRepository<StgOrder, String> {
              select * , rank() over(order by total_revenue desc)   rank_total_revenue
              from revenue_by_product_cat  
          )	 
-          select * from revenue_by_product_cat_sort where rank_total_revenue = 1; 
+          select * from revenue_by_product_cat_sort where rank_total_revenue < 5; 
     """, nativeQuery = true
     )
     fun findHighestRevenueByProductCategoriesDashboard(): List<HighestRevenueByProductCategoriesProjection>

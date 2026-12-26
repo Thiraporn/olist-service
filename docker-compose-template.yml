@@ -8,4 +8,4 @@ services:
     environment:
       ASPNETCORE_ENVIRONMENT: "Development"  # Optionally set the environment
     restart: always  # Ensure the service restarts if it crashes
-
+เ
