@@ -93,11 +93,11 @@ This project focuses on:
 ---
 ## 🚀 Version 
 
-## `1.0.1-SNAPSHOT` → Initial Release
+## `1.0.0-SNAPSHOT` → Initial Release
 - Initial Spring Boot project setup
 - Integrated authentication-service plugin
 
-## `1.0.0` → Features
+## `1.0.1` → Features
 **Branch:** `v1.0-enable-kotlin`  
 **Release Date:** 07/07/2026 – 7:00 PM
 
