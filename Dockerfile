@@ -19,4 +19,4 @@ RUN mvn --settings /root/.m2/settings.xml clean package -DskipTests
 
 EXPOSE 8080
 
-CMD ["java","-jar","target/olist-service-1.0.0.jar"]
+CMD ["java","-jar","target/olist-service-1.0.2.jar"]
